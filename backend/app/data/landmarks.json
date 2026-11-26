@@ -1,0 +1,219 @@
+[
+  {
+    "id": "city_delhi",
+    "city": "Delhi NCR",
+    "name": "Delhi (National Capital Territory)",
+    "lat": 28.6139,
+    "lng": 77.2090
+  },
+  {
+    "id": "city_mumbai",
+    "city": "Mumbai",
+    "name": "Mumbai (Maharashtra)",
+    "lat": 19.0760,
+    "lng": 72.8777
+  },
+  {
+    "id": "city_bengaluru",
+    "city": "Bengaluru",
+    "name": "Bengaluru (Karnataka)",
+    "lat": 12.9716,
+    "lng": 77.5946
+  },
+  {
+    "id": "city_jaipur",
+    "city": "Jaipur",
+    "name": "Jaipur (Rajasthan)",
+    "lat": 26.9124,
+    "lng": 75.7873
+  },
+  {
+    "id": "city_hyderabad",
+    "city": "Hyderabad",
+    "name": "Hyderabad (Telangana)",
+    "lat": 17.3850,
+    "lng": 78.4867
+  },
+  {
+    "id": "city_pune",
+    "city": "Pune",
+    "name": "Pune (Maharashtra)",
+    "lat": 18.5204,
+    "lng": 73.8567
+  },
+  {
+    "id": "city_kolkata",
+    "city": "Kolkata",
+    "name": "Kolkata (West Bengal)",
+    "lat": 22.5726,
+    "lng": 88.3639
+  },
+  {
+    "id": "city_chennai",
+    "city": "Chennai",
+    "name": "Chennai (Tamil Nadu)",
+    "lat": 13.0827,
+    "lng": 80.2707
+  },
+  {
+    "id": "city_ahmedabad",
+    "city": "Ahmedabad",
+    "name": "Ahmedabad (Gujarat)",
+    "lat": 23.0225,
+    "lng": 72.5714
+  },
+  {
+    "id": "city_chandigarh",
+    "city": "Chandigarh",
+    "name": "Chandigarh",
+    "lat": 30.7333,
+    "lng": 76.7794
+  },
+  {
+    "id": "city_lucknow",
+    "city": "Lucknow",
+    "name": "Lucknow (Uttar Pradesh)",
+    "lat": 26.8467,
+    "lng": 80.9462
+  },
+  {
+    "id": "del_cp",
+    "city": "Delhi NCR",
+    "name": "Connaught Place, Central Delhi",
+    "lat": 28.6315,
+    "lng": 77.2167
+  },
+  {
+    "id": "del_airport",
+    "city": "Delhi NCR",
+    "name": "Indira Gandhi International Airport (T3)",
+    "lat": 28.5562,
+    "lng": 77.1000
+  },
+  {
+    "id": "del_ndls",
+    "city": "Delhi NCR",
+    "name": "New Delhi Railway Station (NDLS)",
+    "lat": 28.6430,
+    "lng": 77.2194
+  },
+  {
+    "id": "del_cyberhub",
+    "city": "Delhi NCR",
+    "name": "Cyber Hub, DLF Phase 2, Gurugram",
+    "lat": 28.4952,
+    "lng": 77.0890
+  },
+  {
+    "id": "del_malviya",
+    "city": "Delhi NCR",
+    "name": "Malviya Nagar Metro, South Delhi",
+    "lat": 28.5284,
+    "lng": 77.2062
+  },
+  {
+    "id": "del_noida_sec18",
+    "city": "Delhi NCR",
+    "name": "Sector 18 Atta Market, Noida",
+    "lat": 28.5708,
+    "lng": 77.3271
+  },
+  {
+    "id": "del_hauz_khas",
+    "city": "Delhi NCR",
+    "name": "Hauz Khas Village, South Delhi",
+    "lat": 28.5535,
+    "lng": 77.1945
+  },
+  {
+    "id": "blr_mg_road",
+    "city": "Bengaluru",
+    "name": "MG Road Metro, Central Bengaluru",
+    "lat": 12.9756,
+    "lng": 77.6066
+  },
+  {
+    "id": "blr_indiranagar",
+    "city": "Bengaluru",
+    "name": "100ft Road, Indiranagar",
+    "lat": 12.9719,
+    "lng": 77.6412
+  },
+  {
+    "id": "blr_koramangala",
+    "city": "Bengaluru",
+    "name": "Koramangala Sony World Signal",
+    "lat": 12.9352,
+    "lng": 77.6245
+  },
+  {
+    "id": "blr_whitefield",
+    "city": "Bengaluru",
+    "name": "ITPB, Whitefield",
+    "lat": 12.9858,
+    "lng": 77.7317
+  },
+  {
+    "id": "blr_airport",
+    "city": "Bengaluru",
+    "name": "Kempegowda International Airport (BLR)",
+    "lat": 13.1986,
+    "lng": 77.7066
+  },
+  {
+    "id": "blr_majestic",
+    "city": "Bengaluru",
+    "name": "KSR Bengaluru City Junction (Majestic)",
+    "lat": 12.9781,
+    "lng": 77.5696
+  },
+  {
+    "id": "mum_cst",
+    "city": "Mumbai",
+    "name": "Chhatrapati Shivaji Maharaj Terminus (CSMT)",
+    "lat": 18.9401,
+    "lng": 72.8353
+  },
+  {
+    "id": "mum_bkc",
+    "city": "Mumbai",
+    "name": "Bandra Kurla Complex (BKC)",
+    "lat": 19.0660,
+    "lng": 72.8687
+  },
+  {
+    "id": "mum_airport",
+    "city": "Mumbai",
+    "name": "Chhatrapati Shivaji International Airport (BOM)",
+    "lat": 19.0896,
+    "lng": 72.8656
+  },
+  {
+    "id": "mum_marine_drive",
+    "city": "Mumbai",
+    "name": "Marine Drive, South Mumbai",
+    "lat": 18.9432,
+    "lng": 72.8231
+  },
+  {
+    "id": "jpr_hawa_mahal",
+    "city": "Jaipur",
+    "name": "Hawa Mahal, Badi Choupad, Jaipur",
+    "lat": 26.9239,
+    "lng": 75.8267
+  },
+  {
+    "id": "jpr_station",
+    "city": "Jaipur",
+    "name": "Jaipur Junction Railway Station",
+    "lat": 26.9200,
+    "lng": 75.7878
+  },
+  {
+    "id": "jpr_malviya",
+    "city": "Jaipur",
+    "name": "Malviya Nagar, Gaurav Tower, Jaipur",
+    "lat": 26.8529,
+    "lng": 75.8054
+  }
+]

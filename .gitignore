@@ -1,0 +1,11 @@
+# Node dependencies
+node_modules/
+
+# Python virtual environments & cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Secret API keys (prevents leaking your Gemini/YouTube keys)
+.env
